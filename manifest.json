@@ -2,7 +2,7 @@
   "name": "Tropa Infinita",
   "short_name": "Tropa Infinita",
   "description": "Jogo 2D infinito de defesa e cartas: evolua sua tropa, enfrente Aliens Marombas e Naves-Mãe.",
-  "start_url": "./index.html",
+"start_url": "./index.html",
   "scope": "./",
   "display": "fullscreen",
   "orientation": "portrait",
@@ -28,4 +28,5 @@
       "purpose": "maskable"
     }
   ]
+}
 
